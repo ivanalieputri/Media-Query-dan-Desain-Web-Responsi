@@ -9,14 +9,22 @@ css
 
 /* *{margin: 0px;} */
 /* Body */
-body {
-    /* background-image: url('bunga.jpg'); */
+
+/* body {
     background-color: #fff;
     color: #18294f;
     font-family: 'Roboto';
     font-size: 16 px;
     line-height: 1.6;
     padding-top: 60px;
+} */
+
+body {
+    background-color: #f0f8ff;
+    /* Perubahan eksperimen warna */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
 }
 
 /* Heading */
